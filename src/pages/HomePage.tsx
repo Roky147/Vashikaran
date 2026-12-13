@@ -1,3 +1,4 @@
+import { ContactSection } from '../components/ContactSection';
 import { SafeImage } from '../components/SafeImage';
 import {
   buildWhatsAppEnquiryUrl,
@@ -230,6 +231,8 @@ export function HomePage({ language, onNavigate }: HomePageProps) {
             </div>
           </div>
         </section>
+
+        <ContactSection language={language} />
       </main>
 
       {/* Footer */}
