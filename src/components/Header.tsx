@@ -119,6 +119,16 @@ export function Header({
           >
             {copy.nav.faq}
           </a>
+          <a
+            href="#contact"
+            onClick={(e) => {
+              e.preventDefault();
+              handleNavClick('home', 'contact');
+            }}
+            className="hover:text-ivory transition-colors whitespace-nowrap shrink-0"
+          >
+            {copy.nav.contact}
+          </a>
         </nav>
 
         <div className="flex items-center gap-2 sm:gap-3 shrink-0">
@@ -234,6 +244,16 @@ export function Header({
             className="text-sm font-medium text-ivory-muted py-1.5"
           >
             {copy.nav.faq}
+          </a>
+          <a
+            href="#contact"
+            onClick={(e) => {
+              e.preventDefault();
+              handleNavClick('home', 'contact');
+            }}
+            className="text-sm font-medium text-ivory-muted py-1.5"
+          >
+            {copy.nav.contact}
           </a>
           <button
             type="button"
