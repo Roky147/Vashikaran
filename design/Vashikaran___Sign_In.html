@@ -1,0 +1,217 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — Vashikaran (Midnight Jyotish)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'obsidian': '#11131F',
+            'midnight': '#1A1E33',
+            'midnight-elevated': '#232842',
+            'celestial-gold': '#E2B857',
+            'ivory': '#F4EFE6',
+            'ivory-muted': '#B8B2A6',
+            'whatsapp': '#1B7A43'
+          },
+          fontFamily: {
+            'playfair': ['"Playfair Display"', 'Georgia', 'serif'],
+            'dm': ['"DM Sans"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      vertical-align: middle; overflow: hidden; white-space: nowrap;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-obsidian text-ivory font-dm antialiased">
+  <div class="min-h-screen flex flex-col justify-between relative overflow-hidden">
+    <img src="https://lh3.googleusercontent.com/aida/ALJJyrAe3T-Vyo9xmeX8UrN7Yix76RoZ-99MGxCODO6v9RCkfNiCVlGq7pFU0J1NO9bJ7rGGM7TVmIyMcxPyloyRfn1HmG_tniM_QSBey5WfTHpoWhT1MDqCeabex6xCyvLVaHp2AMhcQwu8b6_GpLb2R228S0iM1OjZs8A2TdFd2KfgP59PD65STRNlEk-WZXYy-FgAQWZxEe-bVdZkD9oQwThAIHH3_4H8wfJYABNw8RtzNUkZPHYLUY82wXxX2tgK" alt="Starlit Indian temple courtyard with glowing golden brass oil lamps" class="absolute inset-0 w-full h-full object-cover opacity-20" data-stitch-original-src="d310fa53ba2062dd===../../images/hero_variant_midnight.jpg">
+    <div class="absolute inset-0 bg-gradient-to-b from-obsidian/90 via-obsidian/85 to-obsidian"></div>
+
+    <!-- Minimal Auth Top Bar -->
+    <header class="relative z-10 max-w-6xl w-full mx-auto px-8 py-6 flex items-center justify-between">
+      <a href="../home-variant-midnight/HomeVariantMidnight.html" class="inline-flex items-center gap-2 text-sm font-medium text-ivory-muted hover:text-celestial-gold transition-colors">
+        <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_back</span>
+        <span>Back to Vashikaran</span>
+      </a>
+      <span class="text-xs font-medium px-3 py-1.5 rounded-full border border-celestial-gold/40 text-celestial-gold">EN / हिन्दी</span>
+    </header>
+
+    <!-- Centered Auth Card -->
+    <main class="relative z-10 flex-1 flex items-center justify-center px-6 py-8">
+      <div class="w-full max-w-md bg-midnight/95 backdrop-blur rounded-2xl border border-celestial-gold/35 p-8 shadow-2xl flex flex-col gap-6">
+
+        <div class="flex flex-col items-center text-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCBGOHqMM1Yu-JiDiL2HTxSjWmOms40KFjY9pIlFWd-kAuwDTTVuYWRmfZi1pWPqRLrjeiJE8qwu-0kQV7XXfdiO-IyY-a0xuEo6EVfag6DXdaYo0KhyrEJpK_6079O1WG2zL6ejQTqDGkJYHoXBZfCt5XkeZ027dwmbMLGwQCUITJHLndsjWbH3R-NYP6ToyG3OgempZSeJD3dOmN7DFgI4v3OcQjnhT1DUscW6fSwhM2tfDNsMQso7Vl9KNoJ2Ng" alt="Vashikaran emblem" class="w-14 h-14 rounded-full object-cover border-2 border-celestial-gold" data-stitch-original-src="622a308bf226041c===../../images/vashikaran_profile_logo.jpg">
+          <div>
+            <h1 class="font-playfair text-3xl font-bold text-ivory">Welcome Back</h1>
+            <p class="text-sm text-ivory-muted mt-1">Sign in with your mobile number to view your Kundli notes and past consultations.</p>
+          </div>
+        </div>
+
+        <!-- Step 1: Phone Number Sign-In Form -->
+        <form id="step-phone" class="flex flex-col gap-4" novalidate>
+          <div class="flex flex-col gap-1.5">
+            <label for="desktop-phone" class="text-xs font-medium text-ivory">Mobile Number (India)</label>
+            <div id="phone-input-wrap" class="flex items-center rounded-xl bg-obsidian border border-celestial-gold/30 overflow-hidden focus-within:border-celestial-gold">
+              <span class="px-3.5 py-3 text-sm text-celestial-gold font-medium border-r border-celestial-gold/20">+91</span>
+              <input id="desktop-phone" type="tel" inputmode="numeric" maxlength="12" placeholder="98765 43210" autocomplete="tel" class="w-full bg-transparent border-0 px-3.5 py-3 text-sm text-ivory placeholder:text-ivory-muted/60 focus:ring-0">
+            </div>
+            <p id="phone-error" hidden class="flex items-center gap-1.5 text-xs text-red-300 mt-0.5">
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">error</span>
+              <span>Please enter a valid 10-digit Indian mobile number.</span>
+            </p>
+          </div>
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-celestial-gold text-obsidian font-bold text-sm hover:opacity-95 transition-opacity">
+            Send One-Time Code
+          </button>
+        </form>
+
+        <!-- Step 2: OTP Verification State -->
+        <form id="step-otp" hidden class="flex flex-col gap-4" novalidate>
+          <div class="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-obsidian border border-celestial-gold/25">
+            <div class="text-xs text-ivory-muted">
+              Code sent to <span id="otp-phone-display" class="text-ivory font-semibold tabular-nums">+91 98765 43210</span>
+            </div>
+            <button type="button" id="btn-change-phone" class="text-xs font-semibold text-celestial-gold hover:underline shrink-0">Change</button>
+          </div>
+
+          <div class="flex flex-col gap-1.5">
+            <div class="flex items-center justify-between">
+              <label for="desktop-otp" class="text-xs font-medium text-ivory">6-Digit One-Time Code</label>
+              <button type="button" id="btn-resend-otp" class="text-xs text-celestial-gold hover:underline">Resend Code</button>
+            </div>
+            <input id="desktop-otp" type="text" inputmode="numeric" maxlength="6" placeholder="• • • • • •" autocomplete="one-time-code" class="w-full rounded-xl bg-obsidian border border-celestial-gold/30 px-4 py-3 text-center text-base font-bold tracking-widest text-ivory placeholder:text-ivory-muted/50 focus:border-celestial-gold focus:ring-celestial-gold tabular-nums">
+            <p id="otp-error" hidden class="flex items-center gap-1.5 text-xs text-red-300 mt-0.5">
+              <span class="material-symbols-outlined text-sm" aria-hidden="true">error</span>
+              <span>Enter the 6-digit code sent to your mobile number.</span>
+            </p>
+            <p id="otp-resent-msg" hidden class="text-xs text-celestial-gold mt-0.5">A new one-time code has been sent.</p>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 rounded-xl bg-celestial-gold text-obsidian font-bold text-sm hover:opacity-95 transition-opacity">
+            Verify &amp; Sign In
+          </button>
+        </form>
+
+        <!-- Step 3: Signed-In Confirmation State -->
+        <div id="step-success" hidden class="flex flex-col items-center text-center gap-4 py-2">
+          <div class="w-12 h-12 rounded-full bg-whatsapp/20 border border-whatsapp flex items-center justify-center text-emerald-300">
+            <span class="material-symbols-outlined text-2xl" aria-hidden="true">check_circle</span>
+          </div>
+          <div>
+            <h2 class="font-playfair text-2xl font-bold text-ivory">You’re Signed In</h2>
+            <p class="text-xs text-ivory-muted mt-1">Your Kundli notes and past consultations are ready.</p>
+          </div>
+          <div class="w-full flex flex-col gap-2 pt-1">
+            <a href="../home-variant-midnight/HomeVariantMidnight.html" class="w-full py-3 rounded-xl bg-celestial-gold text-obsidian font-bold text-sm text-center hover:opacity-95">
+              Go to Sanctuary Home
+            </a>
+            <a href="../services-desktop/ServicesDesktop.html" class="w-full py-3 rounded-xl bg-obsidian border border-celestial-gold/30 text-ivory font-medium text-sm text-center hover:border-celestial-gold">
+              Browse Consultations
+            </a>
+          </div>
+        </div>
+
+        <div class="relative flex items-center justify-center">
+          <div class="border-t border-celestial-gold/20 w-full"></div>
+          <span class="px-3 bg-midnight text-xs text-ivory-muted shrink-0">or continue with</span>
+          <div class="border-t border-celestial-gold/20 w-full"></div>
+        </div>
+
+        <a href="https://wa.me/918918364117?text=Hello%2C%20I%20would%20like%20help%20accessing%20my%20Vashikaran%20account." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 py-3 rounded-xl bg-whatsapp text-white text-sm font-bold hover:opacity-90 transition-opacity">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">chat</span>
+          <span>Sign In Help via WhatsApp (+91 89183 64117)</span>
+        </a>
+
+        <div class="text-center flex flex-col gap-1.5 pt-1">
+          <span class="font-playfair italic text-3xl font-bold text-emerald-300 leading-tight">Click the link below to chat</span>
+          <a href="https://wa.me/+918918364117" target="_blank" rel="noopener noreferrer" class="text-lg font-bold text-amber-200 underline decoration-2 underline-offset-4 hover:text-emerald-300">https://wa.me/+918918364117</a>
+        </div>
+
+        <p class="text-center text-xs text-ivory-muted">
+          New to Vashikaran?
+          <a href="../services-desktop/ServicesDesktop.html" class="text-celestial-gold font-semibold hover:underline">Explore Consultations</a>
+        </p>
+      </div>
+    </main>
+
+    <!-- Minimal Auth Footer -->
+    <footer class="relative z-10 max-w-6xl w-full mx-auto px-8 py-6 text-center flex flex-col gap-2">
+      <p class="text-[11px] text-ivory-muted/80 max-w-2xl mx-auto leading-relaxed">
+        Disclaimer: Our services provide spiritual guidance, traditional practices and astrology-related consultations for personal reflection and educational purposes. Results are not guaranteed.
+      </p>
+      <p class="text-xs text-ivory-muted/80">© 2026 Vashikaran • Ancient Spiritual Wisdom, Modern Guidance.</p>
+    </footer>
+  </div>
+
+  <script>
+    (function() {
+      var stepPhone = document.getElementById('step-phone');
+      var stepOtp = document.getElementById('step-otp');
+      var stepSuccess = document.getElementById('step-success');
+      var phoneInput = document.getElementById('desktop-phone');
+      var phoneError = document.getElementById('phone-error');
+      var otpPhoneDisplay = document.getElementById('otp-phone-display');
+      var otpInput = document.getElementById('desktop-otp');
+      var otpError = document.getElementById('otp-error');
+      var otpResentMsg = document.getElementById('otp-resent-msg');
+      var btnChangePhone = document.getElementById('btn-change-phone');
+      var btnResendOtp = document.getElementById('btn-resend-otp');
+
+      if (stepPhone && stepOtp && stepSuccess) {
+        stepPhone.addEventListener('submit', function(e) {
+          e.preventDefault();
+          var digits = (phoneInput.value || '').replace(/\D/g, '');
+          if (digits.length !== 10) {
+            phoneError.removeAttribute('hidden');
+            return;
+          }
+          phoneError.setAttribute('hidden', '');
+          otpPhoneDisplay.textContent = '+91 ' + digits.slice(0, 5) + ' ' + digits.slice(5);
+          stepPhone.setAttribute('hidden', '');
+          stepOtp.removeAttribute('hidden');
+          otpInput.focus();
+        });
+
+        stepOtp.addEventListener('submit', function(e) {
+          e.preventDefault();
+          var code = (otpInput.value || '').replace(/\D/g, '');
+          if (code.length !== 6) {
+            otpError.removeAttribute('hidden');
+            return;
+          }
+          otpError.setAttribute('hidden', '');
+          stepOtp.setAttribute('hidden', '');
+          stepSuccess.removeAttribute('hidden');
+        });
+
+        btnChangePhone.addEventListener('click', function() {
+          otpError.setAttribute('hidden', '');
+          otpResentMsg.setAttribute('hidden', '');
+          stepOtp.setAttribute('hidden', '');
+          stepPhone.removeAttribute('hidden');
+          phoneInput.focus();
+        });
+
+        btnResendOtp.addEventListener('click', function() {
+          otpError.setAttribute('hidden', '');
+          otpResentMsg.removeAttribute('hidden');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

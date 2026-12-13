@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #11131F;
+  --color-midnight: #1A1E33;
+  --color-midnight-elevated: #232842;
+  --color-celestial-gold: #E2B857;
+  --color-ivory: #F4EFE6;
+  --color-ivory-muted: #B8B2A6;
+  --color-whatsapp: #1B7A43;
+
+  --font-playfair: "Playfair Display", Georgia, serif;
+  --font-dm: "DM Sans", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  vertical-align: middle;
+  overflow: hidden;
+  white-space: nowrap;
+  user-select: none;
+}
+
+[hidden] {
+  display: none !important;
+}

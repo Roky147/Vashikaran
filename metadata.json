@@ -1,0 +1,6 @@
+{
+  "name": "Vashikaran — Ancient Jyotish Wisdom",
+  "description": "Confidential online consultations in Vedic astrology, Kundli analysis, relationship harmony, and traditional mantra practices in Hindi and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
